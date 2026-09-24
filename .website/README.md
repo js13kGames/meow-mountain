@@ -1,4 +1,8 @@
 ---
+genres:
+  - adventure
+  - strategy
+  - rpg
 directors_cut: https://lopis.github.io/meow-mountain/
 post:
   url: https://dev.to/lopis/meow-mountain-postmortem-of-a-13kb-game-5fb6
